@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { ArrowDownRight } from 'lucide-react';
 import { useLanguage } from '../i18n/LanguageContext';
+import { GlassButton } from './liquid-glass';
 
 export function Hero() {
   const { t } = useLanguage();
@@ -50,10 +51,21 @@ export function Hero() {
           transition={{ duration: 0.8, delay: 0.3 }}
           className="flex flex-col sm:flex-row items-center gap-4 w-full md:w-auto mt-8 md:mt-0"
         >
-          <a href="#trabalhos" className="w-full sm:w-auto px-7 py-3.5 minimal-glass-button rounded-xl text-xs uppercase tracking-widest font-bold flex items-center justify-center gap-2 group">
-            {t('hero_cta')}
-            <ArrowDownRight size={16} className="group-hover:translate-x-0.5 group-hover:translate-y-0.5 transition-transform" />
-          </a>
+          <GlassButton
+            asChild
+            material="tinted"
+            size="lg"
+            icon={
+              <ArrowDownRight
+                size={16}
+                className="group-hover:translate-x-0.5 group-hover:translate-y-0.5 transition-transform"
+              />
+            }
+            iconPosition="end"
+            className="w-full sm:w-auto rounded-xl bg-[#f5f5f7] text-black hover:bg-white px-7 py-3.5 text-xs uppercase tracking-widest font-bold group"
+          >
+            <a href="#trabalhos">{t('hero_cta')}</a>
+          </GlassButton>
         </motion.div>
       </div>
       
@@ -62,4 +74,5 @@ export function Hero() {
     </section>
   );
 }
+
 

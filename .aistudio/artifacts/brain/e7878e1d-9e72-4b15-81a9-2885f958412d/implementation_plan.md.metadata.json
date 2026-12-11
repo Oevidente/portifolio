@@ -1,6 +1,0 @@
-{
-  "summary":  "Plano de implementação para o sistema de internacionalização e alternância bilíngue (Português/Inglês) de alta fidelidade e custo zero para todo o portfólio de André Luiz. Inclui arquitetura de i18n sem chamadas de API ou banco, seletor elegante no cabeçalho fixo, tradução completa de todos os 16 projetos com seus estudos de caso, filtros, tags, especialidades, clientes e biografia.",
-  "updatedAt":  "2026-10-21T17:02:14.842438838Z",
-  "requestFeedback":  true,
-  "userFacing":  true
-}
