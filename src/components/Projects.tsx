@@ -8,7 +8,7 @@ import { getDriveImageUrl, handleDriveImageError } from '../lib/googleDrive';
 import { useLanguage } from '../i18n/LanguageContext';
 import { GlassButton, GlassCard, GlassTabs, type GlassOptics } from './liquid-glass';
 import { 
-  Edit3, Sparkles, Image, Filter, ArrowUpRight, CheckCircle2, X, Tag, 
+  Edit3, Image, Filter, ArrowUpRight, CheckCircle2, X, Tag, 
   Lightbulb, Layers, ChevronLeft, ChevronRight, Maximize2
 } from 'lucide-react';
 
@@ -326,11 +326,6 @@ export function Projects({ isAdmin, onSelectProjectToEdit }: ProjectsProps) {
                         {projectGalleryCount > 1 && (
                           <span className="text-[9px] font-medium text-white/70 minimal-glass-subtle px-2.5 py-1 rounded-full uppercase tracking-wider flex items-center gap-1">
                             <Image size={10} /> {lang === 'en' ? 'Gallery' : 'Galeria'} ({projectGalleryCount})
-                          </span>
-                        )}
-                        {project.fromPhotos && (
-                          <span className="text-[8px] font-semibold text-emerald-300 minimal-glass-subtle px-2.5 py-1 rounded-full uppercase tracking-wider flex items-center gap-1">
-                            <Sparkles size={10} /> {lang === 'en' ? 'Customized' : 'Customizada'}
                           </span>
                         )}
                       </div>
